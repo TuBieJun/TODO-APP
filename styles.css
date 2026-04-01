@@ -1,6 +1,29 @@
+:root {
+    --bg: #f4f4f4;
+    --container-bg: #ffffff;
+    --text: #333333;
+    --muted: #888888;
+    --primary: #28a745;
+    --primary-hover: #218838;
+    --danger: #dc3545;
+    --danger-hover: #c82333;
+}
+
+.dark-theme {
+    --bg: #121212;
+    --container-bg: #1e1e1e;
+    --text: #e6e6e6;
+    --muted: #9a9a9a;
+    --primary: #519839;
+    --primary-hover: #3f7a2f;
+    --danger: #e05353;
+    --danger-hover: #c24040;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #f4f4f4;
+    background-color: var(--bg);
+    color: var(--text);
     margin: 0;
     padding: 0;
     display: flex;
@@ -10,7 +33,7 @@ body {
 }
 
 .container {
-    background-color: white;
+    background-color: var(--container-bg);
     padding: 20px;
     border-radius: 8px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
@@ -19,7 +42,7 @@ body {
 
 h1 {
     text-align: center;
-    color: #333;
+    color: var(--text);
 }
 
 .input-section {
@@ -36,7 +59,7 @@ h1 {
 
 #add-btn {
     padding: 10px;
-    background-color: #28a745;
+    background-color: var(--primary);
     color: white;
     border: none;
     border-radius: 0 4px 4px 0;
@@ -44,7 +67,7 @@ h1 {
 }
 
 #add-btn:hover {
-    background-color: #218838;
+    background-color: var(--primary-hover);
 }
 
 #todo-list {
@@ -66,7 +89,7 @@ h1 {
 }
 
 .delete-btn {
-    background-color: #dc3545;
+    background-color: var(--danger);
     color: white;
     border: none;
     padding: 5px 10px;
@@ -75,10 +98,10 @@ h1 {
 }
 
 .delete-btn:hover {
-    background-color: #c82333;
+    background-color: var(--danger-hover);
 }
 
 .completed {
     text-decoration: line-through;
-    color: #888;
+    color: var(--muted);
 }
